@@ -80,10 +80,7 @@ public class UserService {
         return userRepository.findAll(pageable);
     }
   
-    public Optional<User> fetchManagerById(Long id) {
-        return userRepository.findById(id);
-
-    }
+    public Optional<User> fetchManagerById(Long id) { return userRepository.findById(id); }
 
     @Transactional
     public User updateUser(Long id, UserRequestDTO userRequest) {
